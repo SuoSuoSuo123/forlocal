@@ -3,3 +3,65 @@
 void setup(){
   size(400,400);
 }
+
+void draw(){
+   noStroke();
+  background(#A0A0A0);
+  fill(#E8E8E8);
+  rect(100,0,200,320);
+  rect(100,260,200,60);
+  fill(#555555);
+  rect(60,320,280,80);
+  noStroke();
+  fill(#E8E8E8);
+  triangle(100,260,100,320,60,320); 
+  triangle(300,260,300,320,340,320);
+  stroke(0);
+  line(100,260,300,260);
+  
+  fill(#313131);
+  ellipse(130,300,40,20);
+  fill(#E8E8E8);
+  ellipse(130,310,60,20);
+  fill(#313131);
+  ellipse(130,300,70,30);
+  
+  fill(#313131);
+  ellipse(270,300,40,20);
+  fill(#E8E8E8);
+  ellipse(270,310,60,20);
+  fill(#313131);
+  ellipse(270,300,70,30);
+  
+  noStroke();
+  fill(#FA6203);
+  rect(40,100,40,20);
+  fill(#FAAC03);
+  rect(40,120,40,20);
+  fill(#FAD503);
+  rect(40,140,35,20);
+   fill(#FAEE03);
+  rect(40,160,35,20);
+  fill(#D4FA03);
+  rect(40,180,30,20);
+  fill(#AFFA03);
+  rect(40,200,30,20);
+  fill(#03FA04);
+ triangle(40,220,40,260,60,220);
+ 
+  noStroke();
+  fill(#FA6203);
+  rect(320,100,40,20);
+  fill(#FAAC03);
+  rect(320,120,40,20);
+  fill(#FAD503);
+  rect(325,140,35,20);
+   fill(#FAEE03);
+  rect(325,160,35,20);
+  fill(#D4FA03);
+  rect(330,180,30,20);
+  fill(#AFFA03);
+  rect(330,200,30,20);
+  fill(#03FA04);
+ triangle(360,220,360,260,340,220);
+}
