@@ -1,7 +1,10 @@
 //fsagFDczfdw
 //dsavdsavdsa
+Pointer newPointer;
 void setup(){
   size(400,400);
+  newPointer = new Pointer(40,260);
+  
 }
 
 void draw(){
@@ -64,4 +67,8 @@ void draw(){
   rect(330,200,30,20);
   fill(#03FA04);
  triangle(360,220,360,260,340,220);
+ 
+ 
+ newPointer.movingpointer();
+ newPointer.drawpointer();
 }
