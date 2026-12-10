@@ -30,7 +30,7 @@ class Pointer{
      
     }else{
      
-     acc.y=0.02;
+     speed.y= 0.3;
     }
   }
   

@@ -29,8 +29,8 @@ class Pointerright{
        acc.y=-0.03;
      
     }else{
+   speed.y=0.1;
    
-     acc.y=0.01;
     }
   }
   
