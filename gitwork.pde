@@ -100,11 +100,18 @@ void draw(){
   newPointerright.movingpointerright();
  newPointerright.drawpointerright();
  
-if (newPointer.position.y<200){
+if (newPointer.position.y<260&&newPointer.position.y>200){
   if(frameCount%10==0){
     fireframe=(fireframe+1)%fireAnimation1.length;}
-    image(fireAnimation1[fireframe],75,260,100,100);
-}
- 
- 
+    image(fireAnimation1[fireframe],75,260,100,100);}
+    
+    if (newPointer.position.y<200&&newPointer.position.y>140){
+  if(frameCount%10==0){
+    fireframe=(fireframe+1)%fireAnimation2.length;}
+    image(fireAnimation2[fireframe],75,260,100,100);}
+
+ if (newPointer.position.y<140&&newPointer.position.y>100||newPointer.position.y==100){
+  if(frameCount%10==0){
+    fireframe=(fireframe+1)%fireAnimation3.length;}
+    image(fireAnimation3[fireframe],75,260,100,100);}
 }
