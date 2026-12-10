@@ -3,11 +3,13 @@
 Pointer newPointer;
 void setup(){
   size(400,400);
+  //have the pointer on left
   newPointer = new Pointer(40,260);
   
 }
 
 void draw(){
+  //basic background
    noStroke();
   background(#A0A0A0);
   fill(#E8E8E8);
@@ -21,7 +23,7 @@ void draw(){
   triangle(300,260,300,320,340,320);
   stroke(0);
   line(100,260,300,260);
-  
+  //the hearth
   fill(#313131);
   ellipse(130,300,40,20);
   fill(#E8E8E8);
@@ -35,7 +37,7 @@ void draw(){
   ellipse(270,310,60,20);
   fill(#313131);
   ellipse(270,300,70,30);
-  
+  //the thermometer on left
   noStroke();
   fill(#FA6203);
   rect(40,100,40,20);
@@ -51,7 +53,7 @@ void draw(){
   rect(40,200,30,20);
   fill(#03FA04);
  triangle(40,220,40,260,60,220);
- 
+ //the thermometer on right
   noStroke();
   fill(#FA6203);
   rect(320,100,40,20);
@@ -68,6 +70,10 @@ void draw(){
   fill(#03FA04);
  triangle(360,220,360,260,340,220);
  
+ fill(0);
+ ellipse(80,360,40,40);
+ fill(0);
+ ellipse(320,360,40,40);
  
  newPointer.movingpointer();
  newPointer.drawpointer();
