@@ -10,6 +10,7 @@ float D;
 boolean win= false;
 boolean lose= false;
 Bar newBar;
+
 void setup(){
   size(400,400);
   //have the pointer on left
@@ -104,8 +105,9 @@ void draw(){
  newPointer.drawpointer();
   newPointerright.movingpointerright();
  newPointerright.drawpointerright();
+ //detect the distance between the two pointers
  D= dist (newPointer.position.x,newPointer.position.y,newPointerright.position.x,newPointerright.position.y);
-
+//if the player keep them balance the coffee will be good
 if (D>321.5||D<320){
   newBar.L=newBar.L+0.7;
 }
@@ -113,6 +115,7 @@ if (D<321.5&&D>320&&newPointer.position.y>140&&newPointerright.position.y>140){
   newBar.L=newBar.L-0.7;
 }
  newBar.drawBar();
+ //test
  println(newBar.L);
 
  
@@ -152,7 +155,7 @@ if (newPointer.position.y<260&&newPointer.position.y>200){
     
     
     drawcoffee();
-    
+    //win condition.
      if(newBar.L<=-200){
       win=true;
     }

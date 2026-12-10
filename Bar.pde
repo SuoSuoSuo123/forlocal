@@ -1,3 +1,7 @@
+//this is an invisible progress bar- if it reach the good side the player will win. 
+//and yes, if you are keeping the balance too bad you will lose.
+
+
 class Bar{
  
 float L;

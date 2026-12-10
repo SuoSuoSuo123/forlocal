@@ -18,7 +18,8 @@ class Pointer{
       return false;
     }
   }
-  
+  //to hold your mouse it will heat up;
+  //and if you are not pressing it it will coll down.
   void movingpointer(){
     position.add(speed);
     position.y= constrain(position.y, 100,260);
