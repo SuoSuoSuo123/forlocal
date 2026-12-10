@@ -215,3 +215,21 @@ void drawcoffee(){
   ellipse(200,280,80,10);
 
 }
+
+void keyPressed(){
+  if(key=='r'){
+    reset();
+  }
+}
+
+void reset(){
+ win= false;
+ lose= false;
+  newBar.L=0;
+  newPointer.position.y=260;
+newPointerright.position.y=260;
+newPointer.speed.y=0;
+newPointer.acc.y=0;
+newPointerright.speed.y=0;
+newPointerright.acc.y=0;
+}
