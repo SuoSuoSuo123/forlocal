@@ -1,15 +1,15 @@
 //fsagFDczfdw
 //dsavdsavdsa
 Pointer newPointer;
-Bar newBar;
 Pointerright newPointerright;
 PImage[] fireAnimation1;
 PImage[] fireAnimation2;
 PImage[] fireAnimation3;
 int fireframe;
 float D;
-boolean win=false;
-boolean lose=false;
+boolean win= false;
+boolean lose= false;
+Bar newBar;
 void setup(){
   size(400,400);
   //have the pointer on left
@@ -104,9 +104,7 @@ void draw(){
  newPointer.drawpointer();
   newPointerright.movingpointerright();
  newPointerright.drawpointerright();
- 
- 
-D= dist (newPointer.position.x,newPointer.position.y,newPointerright.position.x,newPointerright.position.y);
+ D= dist (newPointer.position.x,newPointer.position.y,newPointerright.position.x,newPointerright.position.y);
 
 if (D>321.5||D<320){
   newBar.L=newBar.L+0.7;
@@ -116,6 +114,10 @@ if (D<321.5&&D>320&&newPointer.position.y>140&&newPointerright.position.y>140){
 }
  newBar.drawBar();
  println(newBar.L);
+
+ 
+ 
+ 
  //playanimation level1 left
 if (newPointer.position.y<260&&newPointer.position.y>200){
   if(frameCount%10==0){
@@ -151,23 +153,32 @@ if (newPointer.position.y<260&&newPointer.position.y>200){
     
     drawcoffee();
     
-    if(newBar.L<=-200){
+     if(newBar.L<=-200){
       win=true;
     }
     if (win==true){
+      fill(255);
       rect(0,0,400,400);
       textSize(60);
       fill(#6C561F);
       text("nice coffee!!!",50,100);
-      if(newBar.L<=200){
-      lose=true;
+
     }
-    if (lose==true){
-      rect(0,0,400,400);
-      textSize(60);
+    
+    
+    if(newBar.L>=200){
+      lose=true;}
+      if (lose==true){
+        fill(255);
+        rect(0,0,400,400);
+        textSize(60);
       fill(#6C561F);
       text("bad coffee!!!",50,100);
-    }
+
+      }
+      
+
+    
     
 }
 
