@@ -15,6 +15,7 @@ void setup(){
   fireAnimation1= new PImage[3];
   for (int i=0; i<fireAnimation1.length; i++){
     fireAnimation1[i] = loadImage("FIRE" + (i+1)+ ".png");}
+   
     
     fireAnimation2= new PImage[3];
   for (int i=0; i<fireAnimation2.length; i++){
@@ -23,7 +24,8 @@ void setup(){
     fireAnimation3= new PImage[3];
   for (int i=0; i<fireAnimation3.length; i++){
     fireAnimation3[i] = loadImage("FIRE" + (i+6)+ ".png");}
-
+ for (int i=0; i<fireAnimation1.length; i++){
+   println(fireAnimation1[i]);}
 }
 
 void draw(){
@@ -97,6 +99,12 @@ void draw(){
  newPointer.drawpointer();
   newPointerright.movingpointerright();
  newPointerright.drawpointerright();
+ 
+if (newPointer.position.y<200){
+  if(frameCount%10==0){
+    fireframe=(fireframe+1)%fireAnimation1.length;}
+    image(fireAnimation1[fireframe],75,260,100,100);
+}
  
  
 }
