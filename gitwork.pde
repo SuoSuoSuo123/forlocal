@@ -1,11 +1,12 @@
 //fsagFDczfdw
 //dsavdsavdsa
 Pointer newPointer;
+Pointerright newPointerright;
 void setup(){
   size(400,400);
   //have the pointer on left
   newPointer = new Pointer(40,260);
-  
+  newPointerright = new Pointerright(360,260);
 }
 
 void draw(){
@@ -77,4 +78,6 @@ void draw(){
  
  newPointer.movingpointer();
  newPointer.drawpointer();
+  newPointerright.movingpointerright();
+ newPointerright.drawpointerright();
 }

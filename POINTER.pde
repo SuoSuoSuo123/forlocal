@@ -29,8 +29,8 @@ class Pointer{
        acc.y=-0.05;
      
     }else{
-      speed.y=0.5;
-     acc.y=0.05;
+     
+     acc.y=0.02;
     }
   }
   
