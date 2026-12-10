@@ -12,15 +12,16 @@ void setup(){
   //have the pointer on left
   newPointer = new Pointer(40,260);
   newPointerright = new Pointerright(360,260);
+  //set temprature level1
   fireAnimation1= new PImage[3];
   for (int i=0; i<fireAnimation1.length; i++){
     fireAnimation1[i] = loadImage("FIRE" + (i+1)+ ".png");}
    
-    
+    //set temprature level2
     fireAnimation2= new PImage[3];
   for (int i=0; i<fireAnimation2.length; i++){
     fireAnimation2[i] = loadImage("FIRE" + (i+3)+ ".png");}
-    
+    //set temprature level3
     fireAnimation3= new PImage[3];
   for (int i=0; i<fireAnimation3.length; i++){
     fireAnimation3[i] = loadImage("FIRE" + (i+6)+ ".png");}
@@ -99,19 +100,72 @@ void draw(){
  newPointer.drawpointer();
   newPointerright.movingpointerright();
  newPointerright.drawpointerright();
- 
+ //playanimation level1 left
 if (newPointer.position.y<260&&newPointer.position.y>200){
   if(frameCount%10==0){
     fireframe=(fireframe+1)%fireAnimation1.length;}
     image(fireAnimation1[fireframe],75,260,100,100);}
-    
+     //playanimation level2 left
     if (newPointer.position.y<200&&newPointer.position.y>140){
   if(frameCount%10==0){
     fireframe=(fireframe+1)%fireAnimation2.length;}
-    image(fireAnimation2[fireframe],75,260,100,100);}
-
+    image(fireAnimation2[fireframe],70,250,120,120);}
+ //playanimation level3 left
  if (newPointer.position.y<140&&newPointer.position.y>100||newPointer.position.y==100){
   if(frameCount%10==0){
     fireframe=(fireframe+1)%fireAnimation3.length;}
-    image(fireAnimation3[fireframe],75,260,100,100);}
+    image(fireAnimation3[fireframe],65,240,130,130);}
+    
+    //playanimation level3 right
+    if (newPointerright.position.y<260&&newPointerright.position.y>200){
+  if(frameCount%10==0){
+    fireframe=(fireframe+1)%fireAnimation1.length;}
+    image(fireAnimation1[fireframe],210,260,100,100);}
+    //playanimation level3 right
+    if (newPointerright.position.y<200&&newPointerright.position.y>140){
+  if(frameCount%10==0){
+    fireframe=(fireframe+1)%fireAnimation2.length;}
+    image(fireAnimation2[fireframe],200,250,120,120);}
+//playanimation level3 right
+ if (newPointerright.position.y<140&&newPointer.position.y>100||newPointerright.position.y==100){
+  if(frameCount%10==0){
+    fireframe=(fireframe+1)%fireAnimation3.length;}
+    image(fireAnimation3[fireframe],190,240,130,130);}
+    
+    
+    drawcoffee();
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+void drawcoffee(){
+  noStroke();
+ 
+  fill(#7BB6C1);
+  ellipse(160,250,40,40);
+   fill( #E8E8E8);
+   ellipse(160,250,30,30);
+    fill(#7BB6C1);
+  rect(160,220,80,60);
+  fill(#95896A);
+  ellipse(200,220,80,10);
+  fill(#7BB6C1);
+  ellipse(200,280,80,10);
+
 }

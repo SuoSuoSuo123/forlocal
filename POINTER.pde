@@ -26,11 +26,11 @@ class Pointer{
   
     if (mousePressed&&mouseonleft()==true){
      
-       acc.y=-0.05;
+       acc.y=-0.07;
      
     }else{
      
-     speed.y= 0.3;
+     speed.y= 0.5;
     }
   }
   

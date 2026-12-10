@@ -26,10 +26,10 @@ class Pointerright{
   
     if (mousePressed&&mouseonright()==true){
      
-       acc.y=-0.03;
+       acc.y=-0.05;
      
     }else{
-   speed.y=0.1;
+   speed.y=0.4;
    
     }
   }
