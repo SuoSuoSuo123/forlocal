@@ -1,14 +1,23 @@
-//fsagFDczfdw
-//dsavdsavdsa
+//////////////////////
+/////////////////////?????????how to cook nice coffee!????????
+///////////////////////press the red button to FIRE!!!
+/////////////////////tips 1:keep the temperature of two sides balance
+////////////////////tips 2; keep the temperature maintained higher than the green section!
+////////////////////tip 3: if you cooked bad coffee or lose your confidence press r to get a new one!
 Pointer newPointer;
 Pointerright newPointerright;
+//there are 3 levels of heat so this is their animations. 
+//the effects that the fire gets bigger when heats up.
 PImage[] fireAnimation1;
 PImage[] fireAnimation2;
 PImage[] fireAnimation3;
 int fireframe;
+//for detecting the distance between two pointers
 float D;
+//win or lose condition
 boolean win= false;
 boolean lose= false;
+//the progress bar.It is not shown to player. 
 Bar newBar;
 
 void setup(){
@@ -49,14 +58,14 @@ void draw(){
   triangle(300,260,300,320,340,320);
   stroke(0);
   line(100,260,300,260);
-  //the hearth
+  //the hearth left
   fill(#313131);
   ellipse(130,300,40,20);
   fill(#E8E8E8);
   ellipse(130,310,60,20);
   fill(#313131);
   ellipse(130,300,70,30);
-  
+  //the hearth right
   fill(#313131);
   ellipse(270,300,40,20);
   fill(#E8E8E8);
@@ -96,22 +105,34 @@ void draw(){
   fill(#03FA04);
  triangle(360,220,360,260,340,220);
  
+ 
+ // the button to control the fire
  fill(0);
  ellipse(80,360,40,40);
  fill(0);
  ellipse(320,360,40,40);
+ fill(#812C2C);
+ ellipse(80,360,20,20);
+ fill(#812C2C);
+ ellipse(320,360,20,20);
  
+ 
+ 
+ //call left pointer
  newPointer.movingpointer();
  newPointer.drawpointer();
+ //call right pointer
   newPointerright.movingpointerright();
  newPointerright.drawpointerright();
  //detect the distance between the two pointers
+ //if they are in the same height, the distance is 320. so if they are not balance it will add or minus on this number. 
  D= dist (newPointer.position.x,newPointer.position.y,newPointerright.position.x,newPointerright.position.y);
-//if the player keep them balance the coffee will be good
+//if the player keep them balance and the high temnperature  the coffee will be good
 if (D>321.5||D<320){
   newBar.L=newBar.L+0.7;
 }
-if (D<321.5&&D>320&&newPointer.position.y>140&&newPointerright.position.y>140){
+
+if (D<321.5&&D>320&&newPointer.position.y<180&&newPointerright.position.y<180){
   newBar.L=newBar.L-0.7;
 }
  newBar.drawBar();
@@ -153,8 +174,10 @@ if (newPointer.position.y<260&&newPointer.position.y>200){
     fireframe=(fireframe+1)%fireAnimation3.length;}
     image(fireAnimation3[fireframe],190,240,130,130);}
     
-    
+    //call coffee
     drawcoffee();
+    
+    
     //win condition.
      if(newBar.L<=-200){
       win=true;
@@ -168,7 +191,7 @@ if (newPointer.position.y<260&&newPointer.position.y>200){
 
     }
     
-    
+    //lose condition(?)
     if(newBar.L>=200){
       lose=true;}
       if (lose==true){
@@ -218,7 +241,7 @@ void drawcoffee(){
   ellipse(200,280,80,10);
 
 }
-
+//reset system
 void keyPressed(){
   if(key=='r'){
     reset();

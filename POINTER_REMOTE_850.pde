@@ -10,7 +10,7 @@ class Pointer{
     speed= new PVector (0,0);
     acc= new PVector(0,0);
   }
-  
+  //detect is the player pressing the button
   boolean mouseonleft(){
     if(mouseX>60&&mouseX<100&&mouseY>340&&mouseY<380){
       return true;
